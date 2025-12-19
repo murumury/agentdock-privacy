@@ -1,8 +1,8 @@
-# Privacy Policy for AgentDock
+# Privacy Policy for SideAgent
 
 Last Updated: December 10, 2025
 
-This Privacy Policy explains how AgentDock (“we”, “us”, or “our”) handles information when you use our Chrome Extension (“the Extension”).
+This Privacy Policy explains how SideAgent (“we”, “us”, or “our”) handles information when you use our Chrome Extension (“the Extension”).
 
 ⸻
 
@@ -75,7 +75,7 @@ You may:
 	•	Clear your chat history at any time
 	•	Disable “Allow Page Content Access”
 	•	Manage or revoke site permissions via:
-chrome://extensions → AgentDock → “Site Access”
+chrome://extensions → SideAgent → “Site Access”
 
 ⸻
 
